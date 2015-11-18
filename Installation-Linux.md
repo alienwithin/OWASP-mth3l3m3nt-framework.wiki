@@ -2,7 +2,7 @@
 ##Pre-Flight Check
 This tutorial will cover installation on Kali 2.0. The current Installed versions of Software are: 
 
-```php  
+```
 Server version: Apache/2.4.10 (Debian)
 Server built:   Aug  1 2015 20:53:57
 
