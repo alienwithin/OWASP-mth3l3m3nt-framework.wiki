@@ -12,7 +12,7 @@ Zend Engine v2.6.0, Copyright (c) 1998-2015 Zend Technologies
 with Zend OPcache v7.0.6-dev, Copyright (c) 1999-2015, by Zend Technologies
 ```
 
-After going through the  [Webserver Configuration](web-server-configs), the setup will be as below, as this is apache 2 the file to edit was : 
+After going through the  [Webserver Configuration](WebServer-Configuration), the setup will be as below, as this is apache 2 the file to edit was : 
 
 ```php 
  /etc/apache2/apache2.conf 
