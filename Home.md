@@ -2,7 +2,7 @@
 
 Welcome to the  [OWASP Mth3l3m3nt framework](https://www.owasp.org/index.php/OWASP_Mth3l3m3nt_Framework_Project "OWASP Mth3l3m3nt Framework is a penetration testing aiding tool and exploitation framework. Mth3l3m3nt provides the ability to create or do custom LFI and RFI exploits fast with little or no effort at all. It also enables you to store all your quick wins based on its ability to manage HTTP bots, say no to runaway web shells and yes to centrally managed herds in large penetration testing engagements. ") User Guide, Here you will find a few tutorials on how to use and configure the system and make it better. 
 
-![OWASP Mth3l3m3nt Framework Dashboard](https://owasp.org/images/7/70/Mth3l3m3nt-dashboard.PNG)
+![OWASP Mth3l3m3nt Framework Dashboard](https://www.owasp.org/images/7/70/Mth3l3m3nt-dashboard.PNG)
 
 
 
