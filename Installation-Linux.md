@@ -17,7 +17,7 @@ After going through the  [Webserver Configuration](WebServer-Configuration), the
 ```php 
  /etc/apache2/apache2.conf 
  ```
-![Check Apache 2 Configuration](gui/img/kali/webserver-config.png)
+![Check Apache 2 Configuration](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-kali/webserver-config.png)
 
 ## Downloading the Software 
 
@@ -30,7 +30,7 @@ Extract these files to  the web root. The default web root for kali linux is :
  ```
 This from a commandline perspective would be as below : 
 
-![Check Apache 2 Configuration](gui/img/kali/downloading-unzipping.png)
+![Downloading and Unzipping](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-kali/downloading-unzipping.png)
 
 If you would like it installed in the Webroot you may move the files after the steps above to the webroot. 
 
@@ -64,7 +64,7 @@ RewriteBase yourSubFolder
  ```
 This could be something as below considering our install-new/ subfolder. 
 
-![Install in a subfolder](gui/img/kali/install-sub-folder.png)
+![Install in a subfolder](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-kali/install-sub-folder.png)
 
 ## First Run
 
@@ -90,6 +90,6 @@ password: mth3l3m3nt
 
 Successful Installation should give you a dashboard as below and you may start using the framework . 
 
-![Successful Installation](gui/img/kali/success-install.png)
+![Successful Installation](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-kali/success-install.png)
 
 Note: By Default the framework utilises the JIG database that is a flat file however if you love RDBMS it supports MySQL, MSSQL and PostgreSQL . This can be switched in the settings. 
