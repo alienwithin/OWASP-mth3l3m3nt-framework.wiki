@@ -1,5 +1,5 @@
 #Installation on Windows
-This tutorial will cover installation on a windows machine running XAMPP. The current installed versions of server software are: 
+This tutorial will cover installation on a windows machine running [XAMPP](https://www.apachefriends.org/index.html). The current installed versions of server software are: 
 
 ```php 
  + Apache 2.4.4
