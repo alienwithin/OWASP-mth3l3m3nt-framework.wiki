@@ -11,7 +11,7 @@ After going through the  [Webserver Configuration](web-server-configs), the setu
 ```php 
 C:\xampp\apache\conf\httpd.conf 
  ```
-![Webserver Configuration](gui/img/win/webserver-config.png )
+![Webserver Configuration](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-win/webserver-config.png )
 
 ## Downloading the Software 
 
@@ -35,8 +35,7 @@ After Extracting the files in this folder, The first thing is giving the right p
 C:\xampp\htdocs\mth\tmp
 C:\xampp\htdocs\mth\framework\data
  ```
-![Configure Right Permissions](gui/img/win/ensure-right-permissions.png )
-
+![Configure Right Permissions](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-win/ensure-right-permissions.png )
 If installed in the web root you are done with what you need to do. If you have it installed in a subfolder e.g. C:\xampp\htdocs\mth in our case . One more step. Edit .htaccess by uncommenting out the line with RewriteBase to reflect the root path for the application, this will be as shown below
 
 ![Configure Htaccess](gui/img/win/configure-htaccess.png )
@@ -65,6 +64,6 @@ password: mth3l3m3nt
 
 Successful Installation should give you a dashboard as below and you may start using the framework . 
 
-![Successful Installation](gui/img/win/success-install-win.png)
+![Successful Installation](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-win/success-install-win.png)
 
 Note: By Default the framework utilises the JIG database that is a flat file however if you love RDBMS it supports MySQL, MSSQL and PostgreSQL . This can be switched in the settings. 
