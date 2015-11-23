@@ -21,17 +21,36 @@ When Implementing any version of OWASP Mth3l3m3nt Framework a little house keepi
 
 ```php 
 server {
-    root /var/www/html;
-    location / {
+        listen   80;
+     
+
+        root /usr/share/nginx/html;
         index index.php index.html index.htm;
-        try_files $uri /index.php?$query_string;
-    }
-    location ~ \.php$ {
-        fastcgi_pass ip_address:port;
-        fastcgi_index index.php;
-        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
-        include fastcgi_params;
-    } 
+
+        server_name owasp.mth3l3m3ntframework.com;
+
+        location / {
+                try_files $uri /index.php?$query_string;
+        }
+
+        error_page 404 /404.html;
+
+        error_page 500 502 503 504 /50x.html;
+        location = /50x.html {
+              root /usr/share/nginx/www;
+        }
+
+        # pass the PHP scripts to FastCGI server listening on /var/run/php5-fpm.sock
+        location ~ \.php$ {
+                try_files $uri =404;
+                fastcgi_pass unix:/var/run/php5-fpm.sock;
+                fastcgi_index index.php;
+                fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+                include fastcgi_params;
+                
+        }
+
+}
  ```
 
 ## Sample IIS Configuration
