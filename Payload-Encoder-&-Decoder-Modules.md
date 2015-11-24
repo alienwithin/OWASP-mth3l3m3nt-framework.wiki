@@ -18,7 +18,7 @@ The process to achieve this is as below:
 
 If successfull result should be as below: 
 
-![Payload Encoded Successfully](gui/img/payloadencdec/payloadencode.png)
+![Payload Encoded Successfully](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/tree/master/documentation/images/payloadencdec/payloadencode.png)
 
 Your final resulting query will be as below: 
 
@@ -46,4 +46,4 @@ You can decode this using the framework to get the source code.
 * Select the encoding type , in our case it's : **Base 64** 
 * Click Decode
 
-![Payload Decoded Successfully](gui/img/payloadencdec/payloaddecode.png)
+![Payload Decoded Successfully](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/tree/master/documentation/images/payloadencdec/payloaddecode.png)
