@@ -78,7 +78,7 @@ server {
 ## Sample Lighttpd Configuration 
 
 ```php 
-$HTTP["host"] =~ "www\.example\.com$" {
+$HTTP["host"] =~ "localhost$" {
     url.rewrite-once = ( "^/(.*?)(\?.+)?$"=>"/index.php/$1?$2" )
     server.error-handler-404 = "/index.php"
 }
