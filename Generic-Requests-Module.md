@@ -21,6 +21,7 @@ The Current Methods Supported are:
 * Click Make Web Request 
 
 Notice whether trace Headers are returned, meaning TRACE is enabled on the server. This can be seen below: 
+
 ![TRACE Request](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/genericRequests/trace.png)
 
 ##OPTIONS Method Sample 
