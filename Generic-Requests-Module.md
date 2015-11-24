@@ -8,7 +8,7 @@ This module is a similar service to [hurl.it](https://www.hurl.it/). We all love
 
 This atleast ensures no paralysis due to lack of modules. 
 The Current Methods Supported are: 
- * GET - Requests data from a specified source and usually has headers and body returned. 
+* GET - Requests data from a specified source and usually has headers and body returned. 
 * TRACE: This method echoes back to the client whatever string has been sent to the server, and is used mainly for debugging purposes. This method, originally assumed harmless, can be used to mount an attack known as Cross Site Tracing. 
 * OPTIONS - This method can be used to determine what other HTTP methods are allowed on the server. 
 * HEAD - Similar to GET Request but does not return a body, only returns HEADERS.
