@@ -6,11 +6,11 @@ This module is to be used to generate backdoors in various languages. To maximiz
 * ASPX
 * JSP
 * JSPX
-*  CFM 
+* CFM 
 
 Without using the **WebHerd** Module the use case for each generated script by default will take the following format. 
 
-```php 
+``` 
 http://victim.site/uploaded/malicious/backdoor.extension?cmd=<command>
 
 ``` 
@@ -24,6 +24,6 @@ Take an example where an attacker finds a vulnerable [XAMPP 1.7.3](http://munir.
 
 Access the shell via:
 
-```php 
+```
 http://victim.site/webdav/shell.php?cmd=whoami
 ```
