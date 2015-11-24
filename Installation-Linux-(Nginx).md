@@ -41,7 +41,7 @@ The result should be as below :
 
 ![Check Correct Listener](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-nginx/confirm-right-listener.png)
 
-If this listener is set to a port e.g. **127.0.0.1:9000** change it to the above. 
+If this listener is set to a port e.g. **127.0.0.1:9000** change it to the above we want to use socket rather than TCP.  
 
 ## Configuring Nginx
 Now we need to configure nginx to listen on this socket and run our scripts through it, as PHP5-FPM is like a seperate webserver in reality. To do this we reconfigure the default site or if you want create a new site. For purposes of this install we will deal with the default one. The configuration can be found in the path below:  
