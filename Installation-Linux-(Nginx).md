@@ -50,7 +50,7 @@ Now we need to configure nginx to listen on this socket and run our scripts thro
 /etc/nginx/sites-available/default 
  ```
 
-the current setup is put as the sample in [Webserver Configuration](web-server-configs). 
+the current setup is put as the sample in [Webserver Configuration](WebServer-Configuration). 
 From here we setup mth3l3m3nt after restarting nginx with the command below.  
 
 ```php 
