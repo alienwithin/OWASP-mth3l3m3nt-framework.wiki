@@ -12,7 +12,6 @@ Without using the **WebHerd** Module the use case for each generated script by d
 
 ``` 
 http://victim.site/uploaded/malicious/backdoor.extension?cmd=<command>
-
 ``` 
 Take an example where an attacker finds a vulnerable [XAMPP 1.7.3](http://munir.skilledsoft.com/xampp-heist/) with default Webdav credentials which allows you to upload a shell in: **http://victim.site/webdav/shell.php** the shell can be generated and used as below : 
 
