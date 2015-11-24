@@ -23,7 +23,7 @@ The Current Methods Supported are:
 Notice whether trace Headers are returned, meaning TRACE is enabled on the server. This can be seen below: 
 ![TRACE Request](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/genericRequests/trace.png)
 
-##Options Method Sample 
+##OPTIONS Method Sample 
 The steps are similar to above the only difference being that now the method changes to OPTIONS.
 
 ![Options Request](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/genericRequests/options.png)
