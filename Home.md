@@ -4,9 +4,9 @@ Welcome to the  [OWASP Mth3l3m3nt framework](https://www.owasp.org/index.php/OWA
 
 ## User Guide TOC
 * [Initial Web Server Configuration](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/WebServer-Configuration)
-* [Installation of OWASP Mth3l3m3nt Framework on Linux running Apache](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Linux-(Apache))
-* [Installation of OWASP Mth3l3m3nt Framework on Linux running Nginx](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Linux-(Nginx))
-* [Installation of OWASP Mth3l3m3nt Framework on Windows running Apache](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Windows-(Apache))
+* [Installation of OMF on Linux running Apache](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Linux-(Apache))
+* [Installation of OMF on Linux running Nginx](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Linux-(Nginx))
+* [Installation of OMF on Windows running Apache](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Windows-(Apache))
 * [Developing LFI Exploit Plugins](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Developing-LFI-Plugins-(Exploits))
 
 
