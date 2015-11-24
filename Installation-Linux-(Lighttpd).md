@@ -75,7 +75,7 @@ The result should be as below for these steps so far.
 
 ![Map lighttpd to FPM for fast CGI use](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-lighttpd/create-symlinks-after-config.png)
 
-The rewrite rule is set in  [Webserver Configuration](web-server-configs) to enable the webserver to obey your fatfree routing engine. Your final lighttpd configuration in: **/etc/lighttpd/lighttpd.conf** should be as below: 
+The rewrite rule is set in  [Webserver Configuration](WebServer-Configuration) to enable the webserver to obey your fatfree routing engine. Your final lighttpd configuration in: **/etc/lighttpd/lighttpd.conf** should be as below: 
 
 ![Final Lighttpd Configuration](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-lighttpd/final-configuration.png)
 
