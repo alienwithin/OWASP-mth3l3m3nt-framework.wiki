@@ -10,6 +10,7 @@ Welcome to the  [OWASP Mth3l3m3nt framework](https://www.owasp.org/index.php/OWA
 * [Installation of OMF on Windows running Apache](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Windows-(Apache))
 * [Using the Generic Requests Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Generic-Requests-Module)
 * [Using the Shell Generator Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Shell-Generator-Module)
+* [Payload Encoder & Decoder Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Payload-Encoder-&-Decoder-Modules)
 * [Using the Payloads Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Payloads-Module)
 * [Developing LFI Exploit Plugins](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Developing-LFI-Plugins-(Exploits))
 
