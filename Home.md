@@ -8,10 +8,14 @@ Welcome to the  [OWASP Mth3l3m3nt framework](https://www.owasp.org/index.php/OWA
 * [Installation of OMF on Linux running Nginx](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Linux-(Nginx))
 * [Installation of OMF on Linux running Lighttpd](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Linux-(Lighttpd))
 * [Installation of OMF on Windows running Apache](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Windows-(Apache))
+* [Using the Payloads Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Payloads-Module)
 * [Using the Generic Requests Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Generic-Requests-Module)
 * [Using the Shell Generator Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Shell-Generator-Module)
 * [Payload Encoder & Decoder Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Payload-Encoder-&-Decoder-Modules)
-* [Using the Payloads Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Payloads-Module)
+* [Client Side Obfuscator Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Client-Side-Obfuscator-Module)
+* [String Tools Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/String-Tools-Module)
+* [LFI Exploit Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/LFI-Exploits-Module)
+* [Web Herd Module (HTTP Bot)](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Web-Herd-Module-(HTTP-Bot))
 * [Developing LFI Exploit Plugins](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Developing-LFI-Plugins-(Exploits))
 
 
