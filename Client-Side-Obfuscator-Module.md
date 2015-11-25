@@ -7,7 +7,7 @@ To use this feature:
 * Paste your payload or string in the text area e.g. 
 
  ```php 
-<script>alert("mth3l3m3nt"></script>
+<script>alert("mth3l3m3nt");</script>
 ```
 
 Successfull encoding will result in an output as below that you can use in the test : 
@@ -15,7 +15,7 @@ Successfull encoding will result in an output as below that you can use in the t
 ```php 
 <script>
 <!--
-document.write(unescape("%3Cscript%3Ealert%28%22mth3l3m3nt%22%3E%3C/script%3E"));
+document.write(unescape("%3Cscript%3Ealert%28%22mth3l3m3nt%22%29%3B%3C/script%3E"));
 //-->
 </script>
  ```
