@@ -5,9 +5,11 @@ To use this feature:
 * Click on **Web Utils** 
 * Click **Client Obfuscator**
 * Paste your payload or string in the text area e.g. 
+
  ```php 
 <script>alert("mth3l3m3nt"></script>
 ```
+
 Successfull encoding will result in an output as below that you can use in the test : 
 
 ```php 
