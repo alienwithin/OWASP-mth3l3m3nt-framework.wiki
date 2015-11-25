@@ -22,4 +22,6 @@ document.write(unescape("%3Cscript%3Ealert%28%22mth3l3m3nt%22%3E%3C/script%3E"))
 
 It may also come in handy if you want to prevent [hotlinking](https://simple.wikipedia.org/wiki/Hotlinking) on your phishing pages as it can obfuscate your full HTML page to this format. 
 
+![Client Side Obfuscation Success](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/cso/obfuscate-success.png)
+
 To reverse the effect paste the encoded payload and click Deobfuscate.
