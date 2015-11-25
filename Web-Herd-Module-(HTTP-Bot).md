@@ -42,7 +42,7 @@ the address to the backdoor is http://demo.owasp-mth3l3m3nt-framework.com/webdav
 * Click on **New Zombie**
 * Fill in the details as shown below: 
 
-![Add Bot](gui/img/webot/add-bot.png)
+![Add Bot](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/webot/add-bot.png)
 
 In this case: 
 * Zombie Name- Owned Framework
@@ -51,7 +51,7 @@ In this case:
 
 Once a bot is added it will appear in the list as below: 
 
-![Bot List](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/tree/master/documentation/images/webot/webot-list.png)
+![Bot List](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/webot/webot-list.png)
 
 ## Controlling Bots
 
@@ -61,7 +61,7 @@ To use a bot click on the control button next to it a new window will appear.
 
 A result will appear an example is shown below: 
 
-![Bot Control](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/tree/master/documentation/images/webot/bot-control.png)
+![Bot Control](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/webot/bot-control.png)
 
 You can add as many bots as you please. Once all is done you need to destroy your bot then remove it from your inventory. 
 
@@ -75,7 +75,7 @@ linux: rm -f script_name
  ```
 
 Our Current host is windows therefore deleting it will be as below: 
-![Bot Delete](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/tree/master/documentation/images/webot/delete-bot.png)
+![Bot Delete](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/webot/delete-bot.png)
 
 * After doing this go back to the bot list by clicking **List all**
 * Click on the **Delete** Button next to the bot.
