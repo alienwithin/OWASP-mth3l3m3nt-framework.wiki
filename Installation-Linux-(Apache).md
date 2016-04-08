@@ -56,6 +56,8 @@ next we configure writeable folders to be writeable. We can do this with the com
 chmod -R 0777 tmp/
 chmod -R 0777 res/
 chmod -R 0777 framework/data/
+chmod -R 0777 incoming/
+chmod -R 0777 scripts/
  ``` 
 If installed in the web root you are done with what you need to do. If you have it installed in a subfolder e.g. /var/www/html/install-new/ . One more step. Edit .htaccess by uncommenting out the line with RewriteBase to reflect. 
 
