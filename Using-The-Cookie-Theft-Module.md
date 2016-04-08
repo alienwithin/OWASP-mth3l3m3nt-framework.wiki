@@ -10,4 +10,4 @@ This module aims to make it easier to give potency to a stored XSS. The simple p
 
 Watch a video of this in action below: 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/ETnAmV3dxRE" frameborder="0" allowfullscreen></iframe>
+[OWASP Mth3l3m3nt Framework vs bWAPP ](https://www.youtube.com/watch?v=ETnAmV3dxRE)
