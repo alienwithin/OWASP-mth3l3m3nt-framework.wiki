@@ -54,7 +54,6 @@ next we configure writeable folders to be writeable. We can do this with the com
 
 ```php 
 chmod -R 0777 tmp/
-chmod -R 0777 res/
 chmod -R 0777 framework/data/
 chmod -R 0777 incoming/
 chmod -R 0777 scripts/
