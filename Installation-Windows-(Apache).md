@@ -38,7 +38,7 @@ C:\xampp\htdocs\mth\framework\data
 ![Configure Right Permissions](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-win/ensure-right-permissions.png )
 If installed in the web root you are done with what you need to do. If you have it installed in a subfolder e.g. C:\xampp\htdocs\mth in our case . One more step. Edit .htaccess by uncommenting out the line with RewriteBase to reflect the root path for the application, this will be as shown below
 
-![Configure Htaccess](gui/img/win/configure-htaccess.png )
+![Configure Htaccess](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-win/configure-htaccess.png )
 
 ## First Run
 
