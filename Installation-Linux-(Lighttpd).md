@@ -123,7 +123,10 @@ chown -R www-data:www-data /var/www/lighttpd
 next we configure writeable folders to be writeable. We can do this with the commands below: 
 
 ```php 
-chmod -R 0777 framework/data/ tmp/
+chmod -R 0777 tmp/
+chmod -R 0777 framework/data/
+chmod -R 0777 incoming/
+chmod -R 0777 scripts/
  ``` 
 ![Downloading OWASP Mth3l3m3nt Framework](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/blob/master/documentation/images/installation-lighttpd/fix-permissions.png)
 
