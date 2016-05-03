@@ -5,6 +5,8 @@ Welcome to the  [OWASP Mth3l3m3nt framework](https://www.owasp.org/index.php/OWA
 ## User Guide TOC
 * [Initial Web Server Configuration](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/WebServer-Configuration)
 * [Installation of OMF on Linux running Apache](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Linux-(Apache))
+* [Installation of OMF on kali Nethunter](http://www.shadowinfosec.io/2016/05/installing-owasp-mth3l3m3nt-on-kali.html)
+* [Installation of OMF on WAMP](http://www.hackingarticles.in/setup-web-penetration-testing-lab-using-owasp-mth3l3m3nt-framework/)
 * [Installation of OMF on Linux running Nginx](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Linux-(Nginx))
 * [Installation of OMF on Linux running Lighttpd](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Linux-(Lighttpd))
 * [Installation of OMF on Windows running Apache](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Installation-Windows-(Apache))
