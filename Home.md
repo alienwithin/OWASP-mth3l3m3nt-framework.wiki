@@ -18,7 +18,7 @@ Welcome to the  [OWASP Mth3l3m3nt framework](https://www.owasp.org/index.php/OWA
 * [String Tools Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/String-Tools-Module)
 * [LFI Exploit Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/LFI-Exploits-Module)
 * [Web Herd Module (HTTP Bot)](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Web-Herd-Module-(HTTP-Bot))
-* [Developing LFI Exploit Plugins](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Developing-LFI-Plugins-(Exploits))
+* [Developing LFI Exploit Plugins --> Deprecated <--](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Developing-LFI-Plugins-(Exploits))
 * [Using the Cookie Theft Module](https://github.com/alienwithin/OWASP-mth3l3m3nt-framework/wiki/Using-The-Cookie-Theft-Module)
 
 
